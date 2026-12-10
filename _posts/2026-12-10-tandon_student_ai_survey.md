@@ -11,7 +11,7 @@ preview: /assets/img/events/studentsurvey_thumb.jpg
 
 <div class="row mt-3 mb-4 justify-content-center">
   <div class="col-sm-8">
-    <img src="/assets/img/events/studentsurvey.jpg" alt="NYU Tandon Student Survey: Generative AI in Learning" class="img-fluid rounded z-depth-1" style="width: 100%; height: auto;">
+    <img src="/assets/img/events/studentsurvey.jpg" alt="NYU Tandon Student Survey: How do you use AI in your learning?" class="img-fluid rounded z-depth-1" style="width: 100%; height: auto;">
   </div>
 </div>
 
