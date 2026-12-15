@@ -43,71 +43,73 @@ public virtual showcases. Many of their projects lead to
 
 <div class="container">
 
-  <!-- Two newest videos -->
+  <!-- Fall 2026 and Spring 2026 -->
   <div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+      <a href="https://youtu.be/TuGRRZa3tH4?si=tOaoVOH2Uc_Z9a3X">
+        {% include figure.html path="/assets/img/events/Fall2026_Showcase.png" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
     <div class="col-sm mt-3 mt-md-0">
       <a href="https://youtu.be/PrhCJnwoydY?si=LMCvGNK6RuGaH4kI">
         {% include figure.html path="/assets/img/events/Spring2026_Showcase.png" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
+  </div>
+
+  <!-- Fall 2025 and Spring 2025 -->
+  <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
       <a href="https://youtu.be/jUeql8BI3O8?si=NixT4UW_BH7noOyF">
         {% include figure.html path="/assets/img/events/Fall2025_Showcase.png" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
-  </div>
-
-  <!-- Spring 2025 and Fall 2024 -->
-  <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
       <a href="https://www.youtube.com/watch?v=ohjggulSOkI">
         {% include figure.html path="/assets/img/events/Spring2025_Showcase.png" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-      <a href="https://www.youtube.com/watch?v=nt7rcNUyoJs">
-        {% include figure.html path="assets/img/events/Fall2024_Showcase.png" class="img-fluid rounded z-depth-1" %}
-      </a>
-    </div>
   </div>
 
-  <!-- Spring 2024 and Fall 2023 -->
+  <!-- Fall 2024 and Spring 2024 -->
   <div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+      <a href="https://www.youtube.com/watch?v=nt7rcNUyoJs">
+        {% include figure.html path="/assets/img/events/Fall2024_Showcase.png" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
     <div class="col-sm mt-3 mt-md-0">
       <a href="https://youtu.be/r7tBBcO1JIM">
         {% include figure.html path="/assets/img/events/Spring2024_Showcase.png" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-      <a href="https://youtu.be/BrnVgvP-vp0">
-        {% include figure.html path="assets/img/events/Fall2023_Showcase.png" class="img-fluid rounded z-depth-1" %}
-      </a>
-    </div>
   </div>
 
-  <!-- Spring 2023 and Fall 2022 -->
+  <!-- Fall 2023 and Spring 2023 -->
   <div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+      <a href="https://youtu.be/BrnVgvP-vp0">
+        {% include figure.html path="/assets/img/events/Fall2023_Showcase.png" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
     <div class="col-sm mt-3 mt-md-0">
       <a href="https://youtu.be/GGO_JL5QUPg">
         {% include figure.html path="/assets/img/events/Spring2023_Showcase.png" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
-    <div class="col-sm mt-3 mt-md-0">
-      <a href="https://youtu.be/27NXbZsmy1I">
-        {% include figure.html path="assets/img/events/Fall2022_Showcase.png" class="img-fluid rounded z-depth-1" %}
-      </a>
-    </div>
   </div>
 
-  <!-- Summer 2022 -->
+  <!-- Fall 2022 and Summer 2022 -->
   <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-      <a href="https://youtu.be/hM4eRWO5DNI">
-        {% include figure.html path="assets/img/events/Summer2022_Showcase.png" class="img-fluid rounded z-depth-1" %}
+      <a href="https://youtu.be/27NXbZsmy1I">
+        {% include figure.html path="/assets/img/events/Fall2022_Showcase.png" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-      &nbsp;
+      <a href="https://youtu.be/hM4eRWO5DNI">
+        {% include figure.html path="/assets/img/events/Summer2022_Showcase.png" class="img-fluid rounded z-depth-1" %}
+      </a>
     </div>
   </div>
 
