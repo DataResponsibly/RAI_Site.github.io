@@ -1,5 +1,64 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://airesponsibly.net/feed.xml" rel="self" type="application/atom+xml" /><link href="https://airesponsibly.net/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-18T17:35:56+00:00</updated><id>https://airesponsibly.net/feed.xml</id><title type="html">Welcome to the Center for Responsible AI at New York University</title><subtitle>Center for Responsible AI at New York University.
-</subtitle><entry><title type="html">R/AI Newsletter - November 2026</title><link href="https://airesponsibly.net/news_events/2026/rai_newsletter_november_2026/" rel="alternate" type="text/html" title="R/AI Newsletter - November 2026" /><published>2026-11-24T12:00:00+00:00</published><updated>2026-11-24T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_newsletter_november_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_newsletter_november_2026/"><![CDATA[]]></content><author><name></name></author><category term="newsletter" /><category term="newsletter" /><category term="lab" /><category term="publications" /><category term="events" /><summary type="html"><![CDATA[R/AI Newsletter - November 2026]]></summary></entry><entry><title type="html">R/AI Newsletter - October 2026</title><link href="https://airesponsibly.net/news_events/2026/rai_newsletter_october_2026/" rel="alternate" type="text/html" title="R/AI Newsletter - October 2026" /><published>2026-10-28T12:00:00+00:00</published><updated>2026-10-28T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_newsletter_october_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_newsletter_october_2026/"><![CDATA[]]></content><author><name></name></author><category term="newsletter" /><category term="newsletter" /><category term="lab" /><category term="publications" /><category term="events" /><summary type="html"><![CDATA[R/AI Newsletter - October 2026]]></summary></entry><entry><title type="html">AI Across the Curriculum: Tandon Forum</title><link href="https://airesponsibly.net/news_events/2026/ai-across-the-curriculum-tandon-forum/" rel="alternate" type="text/html" title="AI Across the Curriculum: Tandon Forum" /><published>2026-10-02T12:00:00+00:00</published><updated>2026-10-02T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/ai-across-the-curriculum-tandon-forum</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/ai-across-the-curriculum-tandon-forum/"><![CDATA[<h2 id="building-a-human-centered-approach-to-ai-in-engineering-education">Building a Human-Centered Approach to AI in Engineering Education</h2>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://airesponsibly.net/feed.xml" rel="self" type="application/atom+xml" /><link href="https://airesponsibly.net/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-18T19:52:16+00:00</updated><id>https://airesponsibly.net/feed.xml</id><title type="html">Welcome to the Center for Responsible AI at New York University</title><subtitle>Center for Responsible AI at New York University.
+</subtitle><entry><title type="html">R/AI Newsletter - December 2026</title><link href="https://airesponsibly.net/news_events/2026/rai_newsletter_december_2026/" rel="alternate" type="text/html" title="R/AI Newsletter - December 2026" /><published>2026-12-18T12:00:00+00:00</published><updated>2026-12-18T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_newsletter_december_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_newsletter_december_2026/"><![CDATA[]]></content><author><name></name></author><category term="newsletter" /><category term="newsletter" /><category term="lab" /><category term="publications" /><category term="events" /><summary type="html"><![CDATA[R/AI Newsletter - December 2026]]></summary></entry><entry><title type="html">R/AI Research for Ukrainian Scholars – Fall 2026 Showcase</title><link href="https://airesponsibly.net/news_events/2026/rai_fallshowcase_2026/" rel="alternate" type="text/html" title="R/AI Research for Ukrainian Scholars – Fall 2026 Showcase" /><published>2026-12-11T12:30:00+00:00</published><updated>2026-12-11T12:30:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_fallshowcase_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_fallshowcase_2026/"><![CDATA[<h5><b>Another Semester of the Responsible AI for Ukraine Program Wraps Up with a Project Showcase!</b></h5>
+
+<p>On <strong>December 11</strong>, R/AI hosted the Fall 2026 <a href="https://airesponsibly.net/RAIforUkraine/">#RAIforUkraine</a> Project Showcase, bringing together research fellows, mentors, partners, and supporters. Fifteen teams presented the results of their research and shared their plans for further work.</p>
+
+<p>Projects ranged from AI-augmented evidential reasoning and the hidden labor involved in using LLMs to the energy cost of retrieval-augmented generation (RAG) systems, refugee location matching, species detection in underwater imagery, and machine learning for materials discovery.</p>
+
+<p>Congratulations to our research fellows, and a big thank-you to our mentors for another productive semester!</p>
+
+<p>🎥 If you missed the live event, you can now <strong><a href="https://www.youtube.com/watch?v=TuGRRZa3tH4">watch the recording</a></strong> on our YouTube channel.</p>
+
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        <a href="https://www.youtube.com/watch?v=TuGRRZa3tH4">
+        <figure>
+
+  <picture>
+    
+
+    <!-- Fallback to the original file -->
+    <img src="/assets/img/events/Fall2026_Showcase.png" class="img-fluid rounded z-depth-1" width="auto" height="auto" onerror="this.onerror=null; $('.responsive-img-srcset').remove();" />
+
+  </picture>
+
+</figure>
+
+        </a>
+    </div>
+</div>]]></content><author><name></name></author><category term="event" /><category term="collaboration" /><category term="RAIforUkraine" /><summary type="html"><![CDATA[R/AI Research Program]]></summary></entry><entry><title type="html">Engineering Education in the Age of AI: Faculty Course</title><link href="https://airesponsibly.net/news_events/2026/engineering-education-in-the-age-of-ai/" rel="alternate" type="text/html" title="Engineering Education in the Age of AI: Faculty Course" /><published>2026-12-11T12:00:00+00:00</published><updated>2026-12-11T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/engineering-education-in-the-age-of-ai</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/engineering-education-in-the-age-of-ai/"><![CDATA[<h2 id="a-five-module-faculty-development-course-at-nyu-tandon">A Five-Module Faculty Development Course at NYU Tandon</h2>
+
+<div class="row mt-3 mb-4">
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <img src="/assets/img/events/facultycourse2026_1.jpg" alt="Engineering Education in the Age of AI faculty course, photo 1" class="img-fluid rounded z-depth-1" style="width: 100%; height: auto;" />
+  </div>
+  <div class="col-sm-6">
+    <img src="/assets/img/events/facultycourse2026_2.jpg" alt="Engineering Education in the Age of AI faculty course, photo 2" class="img-fluid rounded z-depth-1" style="width: 100%; height: auto;" />
+  </div>
+</div>
+
+<p>On <strong>December 11</strong>, we wrapped up the first edition of <em>Engineering Education in the Age of AI</em>, a five-module faculty development course led by R/AI Director <a href="https://engineering.nyu.edu/faculty/julia-stoyanovich">Julia Stoyanovich</a> in collaboration with colleagues across the university. Part of NYU Tandon’s <a href="https://engineering.nyu.edu/ai">AI Across the Curriculum</a> initiative, the course brought faculty together to exchange ideas, share experiences, and explore the opportunities and challenges AI presents for teaching and learning.</p>
+
+<p><strong>The five modules</strong></p>
+
+<ul>
+  <li><strong>Module 1: Foundations of AI for Engineering Faculty</strong> (October 23) established a shared understanding of AI and its implications for education.</li>
+  <li><strong>Module 2: Academic Integrity, Learning Loss, and Policy Design</strong> (October 30), led by Julia Stoyanovich and <a href="https://engineering.nyu.edu/faculty/augustin-guibaud">Augustin Guibaud</a>, co-lead of the AI-Use Policy Working Group, explored questions of student learning, academic integrity, and institutional policies.</li>
+  <li><strong>Module 3: AI in Your Own Teaching Practice</strong> (November 13), led by Julia Stoyanovich and <a href="https://steinhardt.nyu.edu/people/xavier-ochoa">Xavier Ochoa</a> of the NYU AI Institute, focused on practical approaches to using AI in the classroom.</li>
+  <li><strong>Module 4: Redesigning Assignments and Assessment</strong> (December 4), developed by Julia Stoyanovich with extensive input from Xavier Ochoa, had faculty stress-test their own assignments using generative AI. By grading AI-generated solutions against their existing rubrics, participants explored what a correct submission can still tell us about student learning and how to redesign assessments to ensure that students demonstrate the intended competencies.</li>
+  <li><strong>Module 5: Integrating Responsible Engineering into Technical Courses</strong> (December 11) was co-led by Julia Stoyanovich and <a href="https://engineering.nyu.edu/faculty/ludovic-righetti">Ludovic Righetti</a>. <a href="https://engineering.nyu.edu/news/nyu-tandon-integrates-responsible-ai-and-robotics-graduate-education">Building on our ongoing NSF-funded research</a> on responsible AI and robotics education, the module focused on teaching responsibility as an integral part of engineering practice. Faculty examined technical choices in their own disciplines, considered their implications for different stakeholders, and designed activities to bring these considerations into their courses.</li>
+</ul>
+
+<p>Drawing on the course content and feedback from this first offering, we will develop additional training opportunities, resources, and support for Tandon faculty in the spring.</p>
+
+<div class="row mt-4 mb-3">
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <img src="/assets/img/events/facultycourse2026_3.jpg" alt="Engineering Education in the Age of AI faculty course, photo 3" class="img-fluid rounded z-depth-1" style="width: 100%; height: auto;" />
+  </div>
+  <div class="col-sm-6">
+    <img src="/assets/img/events/facultycourse2026_4.jpg" alt="Engineering Education in the Age of AI faculty course, photo 4" class="img-fluid rounded z-depth-1" style="width: 100%; height: auto;" />
+  </div>
+</div>]]></content><author><name></name></author><category term="event" /><category term="education" /><summary type="html"><![CDATA[A five-module faculty development course at NYU Tandon]]></summary></entry><entry><title type="html">R/AI Newsletter - November 2026</title><link href="https://airesponsibly.net/news_events/2026/rai_newsletter_november_2026/" rel="alternate" type="text/html" title="R/AI Newsletter - November 2026" /><published>2026-11-24T12:00:00+00:00</published><updated>2026-11-24T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_newsletter_november_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_newsletter_november_2026/"><![CDATA[]]></content><author><name></name></author><category term="newsletter" /><category term="newsletter" /><category term="lab" /><category term="publications" /><category term="events" /><summary type="html"><![CDATA[R/AI Newsletter - November 2026]]></summary></entry><entry><title type="html">R/AI Newsletter - October 2026</title><link href="https://airesponsibly.net/news_events/2026/rai_newsletter_october_2026/" rel="alternate" type="text/html" title="R/AI Newsletter - October 2026" /><published>2026-10-28T12:00:00+00:00</published><updated>2026-10-28T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_newsletter_october_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_newsletter_october_2026/"><![CDATA[]]></content><author><name></name></author><category term="newsletter" /><category term="newsletter" /><category term="lab" /><category term="publications" /><category term="events" /><summary type="html"><![CDATA[R/AI Newsletter - October 2026]]></summary></entry><entry><title type="html">AI Across the Curriculum: Tandon Forum</title><link href="https://airesponsibly.net/news_events/2026/ai-across-the-curriculum-tandon-forum/" rel="alternate" type="text/html" title="AI Across the Curriculum: Tandon Forum" /><published>2026-10-02T12:00:00+00:00</published><updated>2026-10-02T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/ai-across-the-curriculum-tandon-forum</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/ai-across-the-curriculum-tandon-forum/"><![CDATA[<h2 id="building-a-human-centered-approach-to-ai-in-engineering-education">Building a Human-Centered Approach to AI in Engineering Education</h2>
 
 <div class="row mt-3 mb-4">
   <div class="col-sm-6 mb-3 mb-sm-0">
@@ -59,33 +118,4 @@
 
 <p>From robot vacuums and chess to ELIZA, the first therapy chatbot, and her grandfather calculating Sputnik trajectories, Julia used stories and humor to take the magic out of AI and remind us that we are ultimately in control.</p>
 
-<p>🎥 <a href="https://www.youtube.com/watch?v=ia1NPlM-kLY">Watch on YouTube</a> or 🎧 <a href="https://open.spotify.com/episode/463HLebJiVsw20YIaCZm6b">listen on Spotify</a>.</p>]]></content><author><name></name></author><category term="event" /><category term="education" /><summary type="html"><![CDATA[Julia Stoyanovich joins Nailea Devora on ease to discuss AI and why understanding it matters.]]></summary></entry><entry><title type="html">R/AI Newsletter - May 2026</title><link href="https://airesponsibly.net/news_events/2026/rai_newsletter_may_2026/" rel="alternate" type="text/html" title="R/AI Newsletter - May 2026" /><published>2026-05-21T12:00:00+00:00</published><updated>2026-05-21T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_newsletter_may_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_newsletter_may_2026/"><![CDATA[]]></content><author><name></name></author><category term="newsletter" /><category term="newsletter" /><category term="lab" /><category term="publications" /><category term="events" /><summary type="html"><![CDATA[R/AI Newsletter - May 2026]]></summary></entry><entry><title type="html">R/AI Research for Ukrainian Scholars – Spring 2026 Showcase</title><link href="https://airesponsibly.net/news_events/2026/rai_springshowcase_2026/" rel="alternate" type="text/html" title="R/AI Research for Ukrainian Scholars – Spring 2026 Showcase" /><published>2026-05-08T12:30:00+00:00</published><updated>2026-05-08T12:30:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/rai_springshowcase_2026</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/rai_springshowcase_2026/"><![CDATA[<h5><b>Another Semester of the Responsible AI for Ukraine Program Wraps Up with a Project Showcase!</b></h5>
-
-<!-- xxx -->
-
-<p>On <strong>May 8</strong>, R/AI hosted the Spring 2026 <a href="https://airesponsibly.net/RAIforUkraine/">#RAIforUkraine</a> Project Showcase, bringing together research fellows, mentors, partners, and supporters from across 12 countries. Eleven teams presented research projects spanning our core themes—algorithmic fairness, interpretability, privacy, data management for ML, and evaluation—alongside emerging directions such as multilingual misinformation detection, AI-powered species identification in underwater imagery, and physics-informed generative AI for the design of next-generation catalysts.</p>
-
-<p>The showcase highlighted the progress made over the semester, with presentations covering both current results and publications they aim to pursue. Collectively, these projects reflected one of the most diverse portfolios we have seen to date. A select group of students demonstrating strong progress or particularly promising results will continue their work in Summer 2026 with support from program stipends.</p>
-
-<p>🎥 If you missed the live event, you can now <strong><a href="https://www.youtube.com/watch?v=PrhCJnwoydY">watch the recording</a></strong> on our YouTube channel.</p>
-
-<!-- <iframe width="933" height="525" src="https://youtu.be/jUeql8BI3O8?si=LQhW0mgsJzP4idTn" title="R/AI Research for Ukrainian Scholars – Fall 2025 Showcase" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> -->
-
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        <a href="https://www.youtube.com/watch?v=PrhCJnwoydY">
-        <figure>
-
-  <picture>
-    
-
-    <!-- Fallback to the original file -->
-    <img src="/assets/img/events/Spring2026_Showcase.png" class="img-fluid rounded z-depth-1" width="auto" height="auto" onerror="this.onerror=null; $('.responsive-img-srcset').remove();" />
-
-  </picture>
-
-</figure>
-
-	</a>
-    </div>
-</div>]]></content><author><name></name></author><category term="event" /><category term="collaboration" /><category term="RAIforUkraine" /><summary type="html"><![CDATA[R/AI Research Program]]></summary></entry><entry><title type="html">R/AI Hosts the Spring 2026 NYC Privacy Day</title><link href="https://airesponsibly.net/news_events/2026/nyc_privacy_day/" rel="alternate" type="text/html" title="R/AI Hosts the Spring 2026 NYC Privacy Day" /><published>2026-05-01T12:00:00+00:00</published><updated>2026-05-01T12:00:00+00:00</updated><id>https://airesponsibly.net/news_events/2026/nyc_privacy_day</id><content type="html" xml:base="https://airesponsibly.net/news_events/2026/nyc_privacy_day/"><![CDATA[]]></content><author><name></name></author><category term="event" /><summary type="html"><![CDATA[]]></summary></entry></feed>
+<p>🎥 <a href="https://www.youtube.com/watch?v=ia1NPlM-kLY">Watch on YouTube</a> or 🎧 <a href="https://open.spotify.com/episode/463HLebJiVsw20YIaCZm6b">listen on Spotify</a>.</p>]]></content><author><name></name></author><category term="event" /><category term="education" /><summary type="html"><![CDATA[Julia Stoyanovich joins Nailea Devora on ease to discuss AI and why understanding it matters.]]></summary></entry></feed>
